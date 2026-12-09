@@ -74,12 +74,12 @@ Each solution may include:
 
 📈 Progress
 
-| Difficulty | Solved |
-| ---------- | ------ |
-| 🟢 Easy    | 20     |
-| 🟡 Medium  | 3      |
-| 🔴 Hard    | 0      |
-| **Total**  | **23**  |
+| Difficulty       | Solved |
+| ----------       | ------ |
+| 🟢 Easy/Basic    | 32     |
+| 🟡 Medium        | 3      |
+| 🔴 Hard          | 0      |
+| **Total**        | **23**  |
 
 > This table will be updated as I solve more problems.
 
