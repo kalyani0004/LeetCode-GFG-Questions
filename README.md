@@ -79,7 +79,7 @@ Each solution may include:
 | 🟢 Easy/Basic    | 32     |
 | 🟡 Medium        | 3      |
 | 🔴 Hard          | 0      |
-| **Total**        | **23**  |
+| **Total**        | **35**  |
 
 > This table will be updated as I solve more problems.
 
