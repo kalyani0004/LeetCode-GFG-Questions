@@ -76,10 +76,10 @@ Each solution may include:
 
 | Difficulty       | Solved |
 | ----------       | ------ |
-| 🟢 Easy/Basic    | 32     |
+| 🟢 Easy/Basic    | 34     |
 | 🟡 Medium        | 3      |
 | 🔴 Hard          | 0      |
-| **Total**        | **35**  |
+| **Total**        | **37**  |
 
 > This table will be updated as I solve more problems.
 
